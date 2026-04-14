@@ -1,0 +1,10 @@
+Jones
+50000
+Smith
+75000
+Roberts
+45000
+Wood
+120000
+Johnson
+60000

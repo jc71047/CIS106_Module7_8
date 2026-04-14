@@ -1,0 +1,12 @@
+Johnson
+I
+12
+Smith
+I
+10
+Williams
+O
+12
+Jacobs
+O
+16
